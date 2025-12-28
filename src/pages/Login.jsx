@@ -31,7 +31,7 @@ const Login = () => {
           navigate("/login")
         }
     }
-   const  getAllUser=async()=>{
+   const getAllUser=async()=>{
         let res=await axiosInstance.get("/user")
         console.log(res.data);
         setAllUser(res.data)
